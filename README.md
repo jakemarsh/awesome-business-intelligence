@@ -50,6 +50,7 @@
 - [Power BI Reports](https://learn.microsoft.com/power-bi/) – Reporting capabilities within Power BI.
 - [Mode Analytics](https://mode.com/) – Analytics platform combining SQL, notebooks, and BI.
 - [SAP BusinessObjects](https://www.sap.com/products/technology-platform/businessobjects.html) – Enterprise reporting and dashboarding suite.
+- [Zonewell for HighLevel](https://hl.greatwork.company/zonewell?ref=awelist-awesome-business-intelligence) – Map your contacts and opportunities, draw service areas, and check any lead's distance or area inside workflows. 14-day free trial, then $49/mo.
 
 ## Semantic Layers & Metrics
 
