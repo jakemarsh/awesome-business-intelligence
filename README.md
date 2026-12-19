@@ -50,6 +50,7 @@
 - [Power BI Reports](https://learn.microsoft.com/power-bi/) – Reporting capabilities within Power BI.
 - [Mode Analytics](https://mode.com/) – Analytics platform combining SQL, notebooks, and BI.
 - [SAP BusinessObjects](https://www.sap.com/products/technology-platform/businessobjects.html) – Enterprise reporting and dashboarding suite.
+- [Rowtree for Google Sheets](https://addons.greatwork.company/sheets-org-chart?ref=awelist-awesome-business-intelligence) – Rowtree turns one row per person in Google Sheets into a clear org chart with dotted lines, open roles, photos and department colors.
 
 ## Semantic Layers & Metrics
 
