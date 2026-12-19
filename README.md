@@ -50,6 +50,7 @@
 - [Power BI Reports](https://learn.microsoft.com/power-bi/) – Reporting capabilities within Power BI.
 - [Mode Analytics](https://mode.com/) – Analytics platform combining SQL, notebooks, and BI.
 - [SAP BusinessObjects](https://www.sap.com/products/technology-platform/businessobjects.html) – Enterprise reporting and dashboarding suite.
+- [Formbrief for Google Forms](https://addons.greatwork.company/forms-summary-reports?ref=awelist-awesome-business-intelligence) – Formbrief turns Google Forms responses into a summary report you can filter by date or answer, compare by group and send every week.
 
 ## Semantic Layers & Metrics
 
