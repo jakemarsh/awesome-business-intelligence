@@ -50,6 +50,7 @@
 - [Power BI Reports](https://learn.microsoft.com/power-bi/) – Reporting capabilities within Power BI.
 - [Mode Analytics](https://mode.com/) – Analytics platform combining SQL, notebooks, and BI.
 - [SAP BusinessObjects](https://www.sap.com/products/technology-platform/businessobjects.html) – Enterprise reporting and dashboarding suite.
+- [Scheduled Sheet Reports](https://addons.greatwork.company/sheets-email-reports?ref=awelist-awesome-business-intelligence) – Email a range, a tab or a whole Google Sheet on a schedule as a table, PDF, Excel or CSV. Pause any report, or stop them all, in one click.
 
 ## Semantic Layers & Metrics
 
