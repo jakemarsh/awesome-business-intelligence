@@ -50,6 +50,7 @@
 - [Power BI Reports](https://learn.microsoft.com/power-bi/) – Reporting capabilities within Power BI.
 - [Mode Analytics](https://mode.com/) – Analytics platform combining SQL, notebooks, and BI.
 - [SAP BusinessObjects](https://www.sap.com/products/technology-platform/businessobjects.html) – Enterprise reporting and dashboarding suite.
+- [Trafficledger for Google Sheets](https://addons.greatwork.company/sheets-ga4?ref=awelist-awesome-business-intelligence) – Trafficledger puts GA4 reports in Google Sheets: saved reports, comparisons, AND/OR filters and scheduled refresh.
 
 ## Semantic Layers & Metrics
 
