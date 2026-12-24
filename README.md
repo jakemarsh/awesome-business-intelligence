@@ -50,6 +50,7 @@
 - [Power BI Reports](https://learn.microsoft.com/power-bi/) – Reporting capabilities within Power BI.
 - [Mode Analytics](https://mode.com/) – Analytics platform combining SQL, notebooks, and BI.
 - [SAP BusinessObjects](https://www.sap.com/products/technology-platform/businessobjects.html) – Enterprise reporting and dashboarding suite.
+- [Repstub for HighLevel](https://hl.greatwork.company/commissions?ref=awelist-awesome-business-intelligence) – Repstub turns won deals and paid invoices into commission statements your manager approves. 14-day trial, then $79/mo.
 
 ## Semantic Layers & Metrics
 
