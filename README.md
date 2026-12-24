@@ -50,6 +50,7 @@
 - [Power BI Reports](https://learn.microsoft.com/power-bi/) – Reporting capabilities within Power BI.
 - [Mode Analytics](https://mode.com/) – Analytics platform combining SQL, notebooks, and BI.
 - [SAP BusinessObjects](https://www.sap.com/products/technology-platform/businessobjects.html) – Enterprise reporting and dashboarding suite.
+- [Queryledger for Google Sheets](https://addons.greatwork.company/sheets-search-console?ref=awelist-awesome-business-intelligence) – Queryledger pulls Search Console performance data into Google Sheets and keeps a daily backup, so your history outlasts Google's 16 months.
 
 ## Semantic Layers & Metrics
 
