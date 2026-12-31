@@ -51,6 +51,7 @@
 - [Power BI Reports](https://learn.microsoft.com/power-bi/) – Reporting capabilities within Power BI.
 - [Mode Analytics](https://mode.com/) – Analytics platform combining SQL, notebooks, and BI.
 - [SAP BusinessObjects](https://www.sap.com/products/technology-platform/businessobjects.html) – Enterprise reporting and dashboarding suite.
+- [Rowferry for Google Sheets](https://addons.greatwork.company/sheets-sql?ref=awelist-awesome-business-intelligence) – Run SQL on MySQL, PostgreSQL, SQL Server or Oracle and get the results in Sheets, refreshed on a schedule.
 
 ## Semantic Layers & Metrics
 
